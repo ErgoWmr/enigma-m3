@@ -1,8 +1,7 @@
-Machine Enigma M3
+Machine Enigma
 
 
-Implémentation en Python de la machine de chiffrement Enigma M3 utilisée par la Wehrmacht pendant la Seconde Guerre mondiale.
-
+Implémentation en Python de la machine de chiffrement Enigma utilisée pendant la Seconde Guerre mondiale.
 Projet réalisé par Younes - Master 2 MIAGE - 2025
 
 
