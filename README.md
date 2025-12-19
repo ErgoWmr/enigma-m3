@@ -5,7 +5,7 @@ Implémentation en Python de la machine de chiffrement Enigma M3 utilisée par
 
 la Wehrmacht pendant la Seconde Guerre mondiale.
 
-Projet réalisé par Younes - Master 2 Data Science - 2025
+Projet réalisé par Younes - Master 2 MIAGE - 2025
 
 
 ---
@@ -257,9 +257,7 @@ seul l'affichage des caractères spéciaux est affecté.
 
 Younes
 
-Master 2 Data Science
-
-Apprenti dans un réseau de santé
+Master 2 MIAGE
 
 Projet pédagogique - Décembre 2025
 
