@@ -288,7 +288,7 @@ def menu_principal():
     while True:
         clear_screen()
         print("╔═══════════════════════════╗")
-        print("║   MACHINE ENIGMA M3       ║")
+        print("║   MACHINE ENIGMA          ║")
         print("╚═══════════════════════════╝")
         afficher_config(enigma)
         print("\n--- MENU PRINCIPAL ---")
